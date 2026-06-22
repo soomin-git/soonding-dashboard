@@ -430,21 +430,23 @@ body {
   </div>
 
   <!-- 재고 현황 -->
-  <div class="sec-label">📦 FBA 재고 현황 (2026.06.22 기준 · Seller Central)</div>
+  <div class="sec-label">📦 재고 현황 (2026.06.22 기준 · FBA + CGETC 창고)</div>
   <div class="card">
     <div class="card-t">제품별 재고 수량 · 예상 소진일</div>
-    <div class="card-s">예상 소진일 = 현재 재고 ÷ 일 평균 판매속도(지난 30일 기준) · 🔴 30일 미만 · 🟡 30~90일 · 🟢 90일 이상</div>
+    <div class="card-s">예상 소진일 = FBA 가용재고 ÷ 일 평균 판매속도(지난 30일 기준) · 🔴 30일 미만 · 🟡 30~90일 · 🟢 90일 이상 · CGETC: 미국 창고 보유 재고</div>
     <table class="tbl" id="invTable">
       <thead>
         <tr>
           <th>상품</th>
           <th class="r">FBA 가용재고</th>
           <th class="r">입고중</th>
+          <th class="r" style="color:var(--blue);">CGETC 창고</th>
+          <th class="r" style="color:var(--purple);">총 재고</th>
           <th class="r">30일 판매</th>
           <th class="r">일 판매속도</th>
           <th class="r">예상 소진일</th>
           <th>상태</th>
-          <th style="min-width:160px;">재고 여유</th>
+          <th style="min-width:140px;">재고 여유</th>
         </tr>
       </thead>
       <tbody id="invTbody"></tbody>
@@ -535,6 +537,16 @@ const inventory = {
   'B0G6CLRJYK': { available:866, inbound:0,   units30d:6   },
 };
 
+// CGETC 창고 재고 (2026.06.22 기준 · erp.cgetc.com)
+const cgetcInventory = {
+  'B0F8STGMNS': { qty:47,  ret:0,   sku:'SD-CLEANSER'   },
+  'B0F8SHC3KD': { qty:106, ret:0,   sku:'SD-CREAM'      },
+  'B0FX1SC6S9': { qty:933, ret:0,   sku:'SD-CL50'       },
+  'B0F8SWGCBN': { qty:6,   ret:586, sku:'SD-SERUM'      },
+  'B0F8SBMDZ3': { qty:765, ret:0,   sku:'SD-TONER'      },
+  'B0G6CLRJYK': { qty:394, ret:0,   sku:'SD-TONER-PADS' },
+};
+
 // Render inventory table
 (function(){
   const asins = ['B0F8STGMNS','B0F8SHC3KD','B0FX1SC6S9','B0F8SWGCBN','B0F8SBMDZ3','B0G6CLRJYK'];
@@ -551,6 +563,7 @@ const inventory = {
   let html = '';
   asins.forEach(asin => {
     const inv = inventory[asin];
+    const cg = cgetcInventory[asin] || { qty:0, ret:0, sku:'' };
     const dailyRate = +(inv.units30d / 30).toFixed(1);
     const rawDays = dailyRate > 0 ? Math.round(inv.available / dailyRate) : 9999;
     const days = Math.min(rawDays, 999);
@@ -566,6 +579,8 @@ const inventory = {
       <td><div class="pname">${names[asin]}</div><div class="pasin">${asin}</div></td>
       <td class="r" style="font-size:14px; font-weight:800;">${inv.available.toLocaleString()}</td>
       <td class="r" style="color:var(--blue);">${inv.inbound > 0 ? '+' + inv.inbound : '-'}</td>
+      <td class="r" style="color:var(--blue); font-weight:700;">${cg.ret > 0 ? cg.qty + '<span style=\"font-size:10px;color:var(--muted);\"> (+반품 ' + cg.ret + ')</span>' : cg.qty}</td>
+      <td class="r" style="color:var(--purple); font-weight:800;">${(inv.available + cg.qty + cg.ret).toLocaleString()}</td>
       <td class="r">${inv.units30d}</td>
       <td class="r">${dailyRate}/일</td>
       <td class="r" style="font-weight:700;">${daysDisplay}</td>
