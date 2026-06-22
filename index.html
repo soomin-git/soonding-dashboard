@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Soonding Amazon US ëìë³´ë</title>
+<title>Soonding Amazon US 대시보드</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -29,7 +29,7 @@ body {
   color: var(--text);
 }
 
-/* ââ Header ââ */
+/* ── Header ── */
 .header {
   background: linear-gradient(135deg, var(--dark) 0%, var(--mid) 100%);
   padding: 16px 28px;
@@ -45,7 +45,7 @@ body {
 .h-sub { color: rgba(255,255,255,0.55); font-size: 11px; margin-top: 2px; }
 .h-badge { background: rgba(255,153,0,0.18); border: 1px solid rgba(255,153,0,0.45); color: var(--orange); padding: 4px 11px; border-radius: 20px; font-size: 11px; font-weight: 600; }
 
-/* ââ Layout ââ */
+/* ── Layout ── */
 .wrap { padding: 20px 28px 40px; max-width: 1380px; margin: 0 auto; }
 
 .sec-label {
@@ -56,7 +56,7 @@ body {
 }
 .sec-label::after { content: ''; flex: 1; height: 1px; background: var(--border); }
 
-/* ââ KPI ââ */
+/* ── KPI ── */
 .kpi-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
 
 .kpi {
@@ -74,7 +74,7 @@ body {
 .dn { color: var(--red); }
 .neu { color: var(--muted); }
 
-/* ââ Cards ââ */
+/* ── Cards ── */
 .row2 { display: grid; grid-template-columns: 1.6fr 1fr; gap: 12px; }
 .row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
 
@@ -90,7 +90,7 @@ body {
 .ch { position: relative; height: 240px; }
 .ch-sm { position: relative; height: 190px; }
 
-/* ââ Table ââ */
+/* ── Table ── */
 .tbl { width: 100%; border-collapse: collapse; font-size: 12px; }
 .tbl th { padding: 8px 12px; background: #f9fafb; color: var(--muted); font-weight: 700; font-size: 10px; text-transform: uppercase; letter-spacing: 0.5px; text-align: left; border-bottom: 1px solid var(--border); }
 .tbl th.r { text-align: right; }
@@ -111,7 +111,7 @@ body {
 .bar-bg { flex: 1; height: 5px; background: #f0f2f5; border-radius: 3px; overflow: hidden; }
 .bar-fill { height: 100%; border-radius: 3px; }
 
-/* ââ Insight cards ââ */
+/* ── Insight cards ── */
 .ins-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
 .ins {
   background: var(--card);
@@ -124,7 +124,7 @@ body {
 .ins-t { font-size: 12px; font-weight: 700; margin-bottom: 4px; }
 .ins-b { font-size: 11px; color: var(--muted); line-height: 1.5; }
 
-/* ââ Cumul banner ââ */
+/* ── Cumul banner ── */
 .banner {
   background: linear-gradient(135deg, var(--dark) 0%, #2d4263 100%);
   border-radius: 11px;
@@ -140,7 +140,7 @@ body {
 
 .footer { text-align: center; padding: 20px; color: #9ca3af; font-size: 11px; }
 
-/* ââ Product Modal ââ */
+/* ── Product Modal ── */
 .modal-overlay {
   display: none; position: fixed; inset: 0;
   background: rgba(0,0,0,0.55); z-index: 200;
@@ -180,163 +180,163 @@ body {
   <div class="h-left">
     <div class="logo">SOONDING</div>
     <div>
-      <div class="h-title">Amazon US Business Reports ëìë³´ë</div>
-      <div class="h-sub">Amazon Seller Central ë°ì´í° ê¸°ì¤ Â· 2025ë 6ì ~ 2026ë 6ì</div>
+      <div class="h-title">Amazon US Business Reports 대시보드</div>
+      <div class="h-sub">Amazon Seller Central 데이터 기준 · 2025년 6월 ~ 2026년 6월</div>
     </div>
   </div>
-  <div class="h-badge">ð ìë°ì´í¸: 2026.06.19</div>
+  <div class="h-badge">📅 업데이트: 2026.06.19</div>
 </div>
 
 <div class="wrap">
 
-  <!-- ëì  ë°°ë -->
-  <div class="sec-label">ð ë°ì¹­ ì´í ëì  (2025.06 ~ 2026.06)</div>
+  <!-- 누적 배너 -->
+  <div class="sec-label">🚀 런칭 이후 누적 (2025.06 ~ 2026.06)</div>
   <div class="banner">
-    <div class="ban-item"><div class="ban-v">$143,885</div><div class="ban-l">ëì  ë§¤ì¶</div></div>
-    <div class="ban-item"><div class="ban-v">8,422</div><div class="ban-l">ëì  ì£¼ë¬¸ê±´</div></div>
-    <div class="ban-item"><div class="ban-v">220,211</div><div class="ban-l">ëì  ì¸ì</div></div>
-    <div class="ban-item"><div class="ban-v">5.56%</div><div class="ban-l">íê·  ì íì¨</div></div>
+    <div class="ban-item"><div class="ban-v">$143,885</div><div class="ban-l">누적 매출</div></div>
+    <div class="ban-item"><div class="ban-v">8,422</div><div class="ban-l">누적 주문건</div></div>
+    <div class="ban-item"><div class="ban-v">220,211</div><div class="ban-l">누적 세션</div></div>
+    <div class="ban-item"><div class="ban-v">5.56%</div><div class="ban-l">평균 전환율</div></div>
   </div>
 
-  <!-- KPI (5ì ê¸°ì¤) -->
-  <div class="sec-label">ð 5ì ì¤ì  (ìµê·¼ ìì± ì)</div>
+  <!-- KPI (5월 기준) -->
+  <div class="sec-label">📊 5월 실적 (최근 완성 월)</div>
   <div class="kpi-row">
     <div class="kpi">
       <div class="kpi-l">Ordered Product Sales</div>
       <div class="kpi-v">$10,501</div>
-      <div class="kpi-s">ì£¼ë¬¸ ê¸°ì¤ ë§¤ì¶</div>
-      <div class="kpi-c dn">â¼ 39.8% vs 4ì($17,429)</div>
+      <div class="kpi-s">주문 기준 매출</div>
+      <div class="kpi-c dn">▼ 39.8% vs 4월($17,429)</div>
     </div>
     <div class="kpi">
       <div class="kpi-l">Units Ordered</div>
       <div class="kpi-v">683</div>
-      <div class="kpi-s">íë§¤ ìë</div>
-      <div class="kpi-c dn">â¼ 43.3% vs 4ì(1,204)</div>
+      <div class="kpi-s">판매 수량</div>
+      <div class="kpi-c dn">▼ 43.3% vs 4월(1,204)</div>
     </div>
     <div class="kpi">
       <div class="kpi-l">Sessions</div>
       <div class="kpi-v">7,624</div>
-      <div class="kpi-s">ì´ ì¸ìì</div>
-      <div class="kpi-c dn">â¼ 32.8% vs 4ì(11,351)</div>
+      <div class="kpi-s">총 세션수</div>
+      <div class="kpi-c dn">▼ 32.8% vs 4월(11,351)</div>
     </div>
     <div class="kpi">
-      <div class="kpi-l">ì íì¨ (CVR)</div>
+      <div class="kpi-l">전환율 (CVR)</div>
       <div class="kpi-v" style="color:var(--green);">8.76%</div>
       <div class="kpi-s">Order Item Session %</div>
-      <div class="kpi-c dn">â¼ 1.21%p vs 4ì(9.97%)</div>
+      <div class="kpi-c dn">▼ 1.21%p vs 4월(9.97%)</div>
     </div>
     <div class="kpi">
       <div class="kpi-l">Avg Selling Price</div>
       <div class="kpi-v">$15.38</div>
-      <div class="kpi-s">íê·  íë§¤ ë¨ê°</div>
-      <div class="kpi-c up">â² 6.2% vs 4ì($14.48)</div>
+      <div class="kpi-s">평균 판매 단가</div>
+      <div class="kpi-c up">▲ 6.2% vs 4월($14.48)</div>
     </div>
   </div>
 
-  <!-- ì°¨í¸ Row 1 -->
-  <div class="sec-label">ð ìë³ ë§¤ì¶ & ì£¼ë¬¸ í¸ë ë</div>
+  <!-- 차트 Row 1 -->
+  <div class="sec-label">📈 월별 매출 & 주문 트렌드</div>
   <div class="row2">
     <div class="card">
-      <div class="card-t">ìë³ ë§¤ì¶ (Ordered Product Sales)</div>
-      <div class="card-s">2025.06 ~ 2026.06 Â· Amazon Business Reports ê¸°ì¤ Â· *6ìì 6/18ê¹ì§ ì§ê³</div>
+      <div class="card-t">월별 매출 (Ordered Product Sales)</div>
+      <div class="card-s">2025.06 ~ 2026.06 · Amazon Business Reports 기준 · *6월은 6/18까지 집계</div>
       <div class="ch"><canvas id="revenueChart"></canvas></div>
     </div>
     <div class="card">
-      <div class="card-t">ìë³ ì£¼ë¬¸ ìë</div>
-      <div class="card-s">Units Ordered ê¸°ì¤</div>
+      <div class="card-t">월별 주문 수량</div>
+      <div class="card-s">Units Ordered 기준</div>
       <div class="ch"><canvas id="unitsChart"></canvas></div>
     </div>
   </div>
 
-  <!-- ì°¨í¸ Row 2 -->
-  <div class="sec-label">ð¯ ì¸ì & ì íì¨ í¸ë ë</div>
+  <!-- 차트 Row 2 -->
+  <div class="sec-label">🎯 세션 & 전환율 트렌드</div>
   <div class="row3">
     <div class="card">
-      <div class="card-t">ìë³ ì¸ìì</div>
-      <div class="card-s">10ìÂ·11ì ë ì´ë²¤í¸ë¡ ê¸ë± í ì ìí</div>
+      <div class="card-t">월별 세션수</div>
+      <div class="card-s">10월·11월 딜 이벤트로 급등 후 정상화</div>
       <div class="ch-sm"><canvas id="sessionChart"></canvas></div>
     </div>
     <div class="card">
-      <div class="card-t">ìë³ ì íì¨ (CVR)</div>
-      <div class="card-s">2026ë ì´í ê¾¸ì¤í ìì¹ì¸</div>
+      <div class="card-t">월별 전환율 (CVR)</div>
+      <div class="card-s">2026년 이후 꾸준한 상승세</div>
       <div class="ch-sm"><canvas id="cvrChart"></canvas></div>
     </div>
     <div class="card">
-      <div class="card-t">íê·  íë§¤ ë¨ê°</div>
-      <div class="card-s">Avg Selling Price ì¶ì´</div>
+      <div class="card-t">평균 판매 단가</div>
+      <div class="card-s">Avg Selling Price 추이</div>
       <div class="ch-sm"><canvas id="aspChart"></canvas></div>
     </div>
   </div>
 
-  <!-- ê´ê³ ë¹ & ACOS -->
-  <div class="sec-label">ð° SP ê´ê³ ë¹ & ACOS ë¶ì (Amazon Campaign Manager Â· 2026.04~)</div>
+  <!-- 광고비 & ACOS -->
+  <div class="sec-label">💰 SP 광고비 & ACOS 분석 (Amazon Campaign Manager · 2026.04~)</div>
   <div class="row2">
     <div class="card">
-      <div class="card-t">ìë³ ë§¤ì¶ vs SP ê´ê³ ë¹</div>
-      <div class="card-s">ë°ì´í° ìì§ ê°ë¥ ê¸°ê°: 2026ë 4ì~ Â· ì´ì  ê¸°ê°ì ë ì§ ì íì¼ë¡ ë¯¸ì¡°í</div>
+      <div class="card-t">월별 매출 vs SP 광고비</div>
+      <div class="card-s">데이터 수집 가능 기간: 2026년 4월~ · 이전 기간은 날짜 제한으로 미조회</div>
       <div class="ch"><canvas id="adSpendChart"></canvas></div>
     </div>
     <div class="card">
       <div class="card-t">ACOS (Advertising Cost of Sale)</div>
-      <div class="card-s">ACOS = ê´ê³ ë¹ Ã· ë§¤ì¶ Â· ë®ììë¡ ê´ê³  í¨ì¨ ì°ì</div>
+      <div class="card-s">ACOS = 광고비 ÷ 매출 · 낮을수록 광고 효율 우수</div>
       <div class="ch"><canvas id="acosChart"></canvas></div>
     </div>
   </div>
-  <!-- ACOS ìì½ ì¹´ë -->
+  <!-- ACOS 요약 카드 -->
   <div class="ins-row" style="margin-top:12px;">
     <div class="ins">
-      <div class="ins-icon">ð</div>
-      <div class="ins-t">4ì ACOS 15.1%</div>
-      <div class="ins-b">ê´ê³ ë¹ $2,624 / ë§¤ì¶ $17,429 Â· ê´ê³  í¨ì¨ ì°ì Â· ë§¤ì¶ ìµê³  ë¬ì±ì</div>
+      <div class="ins-icon">📅</div>
+      <div class="ins-t">4월 ACOS 15.1%</div>
+      <div class="ins-b">광고비 $2,624 / 매출 $17,429 · 광고 효율 우수 · 매출 최고 달성월</div>
     </div>
     <div class="ins">
-      <div class="ins-icon">ð</div>
-      <div class="ins-t">5ì ACOS 20.9%</div>
-      <div class="ins-b">ê´ê³ ë¹ $2,194 / ë§¤ì¶ $10,501 Â· ë§¤ì¶ íë½ì¼ë¡ ACOS ìì¹</div>
+      <div class="ins-icon">📅</div>
+      <div class="ins-t">5월 ACOS 20.9%</div>
+      <div class="ins-b">광고비 $2,194 / 매출 $10,501 · 매출 하락으로 ACOS 상승</div>
     </div>
     <div class="ins">
-      <div class="ins-icon">ð</div>
-      <div class="ins-t">6ì(~22ì¼) ACOS 38.9%</div>
-      <div class="ins-b">ê´ê³ ë¹ $1,442 / ë§¤ì¶ $3,704 Â· ì ë¯¸ìì±ì¼ë¡ ë¨ì ë¹êµ ë¶ê°</div>
+      <div class="ins-icon">📅</div>
+      <div class="ins-t">6월(~22일) ACOS 38.9%</div>
+      <div class="ins-b">광고비 $1,442 / 매출 $3,704 · 월 미완성으로 단순 비교 불가</div>
     </div>
   </div>
 
-  <!-- ì íë³ 5ì ë§¤ì¶ ë¶ì ì°¨í¸ -->
-  <div class="sec-label">ð ì íë³ ë§¤ì¶ ë¶ì (2026ë 5ì Â· Business Reports)</div>
+  <!-- 제품별 5월 매출 분석 차트 -->
+  <div class="sec-label">📊 제품별 매출 분석 (2026년 5월 · Business Reports)</div>
   <div class="row2">
     <div class="card">
-      <div class="card-t">ì íë³ ë§¤ì¶ ìì</div>
-      <div class="card-s">Ordered Product Sales ê¸°ì¤ Â· 5ì í ë¬ Â· ì´ $10,501</div>
+      <div class="card-t">제품별 매출 순위</div>
+      <div class="card-s">Ordered Product Sales 기준 · 5월 한 달 · 총 $10,501</div>
       <div style="position:relative; height:220px;"><canvas id="productRevChart"></canvas></div>
     </div>
     <div class="card">
-      <div class="card-t">ì íë³ íë§¤ ìë</div>
-      <div class="card-s">Units Ordered ê¸°ì¤ Â· 5ì í ë¬ Â· ì´ 683ê°</div>
+      <div class="card-t">제품별 판매 수량</div>
+      <div class="card-s">Units Ordered 기준 · 5월 한 달 · 총 683개</div>
       <div style="position:relative; height:220px;"><canvas id="productUnitsChart"></canvas></div>
     </div>
   </div>
 
-  <!-- ì í íì´ë¸ -->
-  <div class="sec-label">ð¦ ì íë³ ì¤ì  (5ì 2026 Â· Business Reports By Child Item)</div>
+  <!-- 제품 테이블 -->
+  <div class="sec-label">📦 제품별 실적 (5월 2026 · Business Reports By Child Item)</div>
   <div class="card">
-    <div class="card-t">ASINë³ ë§¤ì¶ Â· ìë Â· íê· ë¨ê° Â· íì´ì§ë·°</div>
-    <div class="card-s">Amazon Seller Central Business Reports > Detail Page Sales and Traffic By Child Item Â· 2026.05.01~05.31</div>
+    <div class="card-t">ASIN별 매출 · 수량 · 평균단가 · 페이지뷰</div>
+    <div class="card-s">Amazon Seller Central Business Reports > Detail Page Sales and Traffic By Child Item · 2026.05.01~05.31</div>
     <table class="tbl">
       <thead>
         <tr>
-          <th>ìí</th>
-          <th class="r">ë§¤ì¶</th>
-          <th class="r">íë§¤ë</th>
-          <th class="r">íê· ë¨ê°</th>
-          <th class="r">ì¸ì</th>
+          <th>상품</th>
+          <th class="r">매출</th>
+          <th class="r">판매량</th>
+          <th class="r">평균단가</th>
+          <th class="r">세션</th>
           <th class="r">CVR</th>
-          <th style="min-width:130px;">ë§¤ì¶ ë¹ì¤</th>
-          <th>ìì</th>
+          <th style="min-width:130px;">매출 비중</th>
+          <th>순위</th>
         </tr>
       </thead>
       <tbody>
         <tr class="clickable" onclick="openProdModal('B0F8STGMNS')">
-          <td><div class="pname">ì ¤ë¦¬ í¸ë© í¬ì´ í´ë ì  100ml</div><div class="pasin">B0F8STGMNS Â· í´ë¦­í´ì ìë³ ì¶ì´ ë³´ê¸° â</div></td>
+          <td><div class="pname">젤리 푸딩 포어 클렌저 100ml</div><div class="pasin">B0F8STGMNS · 클릭해서 월별 추이 보기 →</div></td>
           <td class="r" style="font-size:14px;">$3,778</td>
           <td class="r" style="color:var(--orange); font-size:14px; font-weight:800;">265</td>
           <td class="r">$14.26</td>
@@ -348,10 +348,10 @@ body {
               <span style="font-size:10px; color:var(--muted); white-space:nowrap;">38.8%</span>
             </div>
           </td>
-          <td><span class="pill pill-g">ð¥ 1ì</span></td>
+          <td><span class="pill pill-g">🥇 1위</span></td>
         </tr>
         <tr class="clickable" onclick="openProdModal('B0F8SHC3KD')">
-          <td><div class="pname">íì´ëë¡ ë°°ë¦¬ì´ í¬ë¦¼ 80ml</div><div class="pasin">B0F8SHC3KD Â· í´ë¦­í´ì ìë³ ì¶ì´ ë³´ê¸° â</div></td>
+          <td><div class="pname">하이드로 배리어 크림 80ml</div><div class="pasin">B0F8SHC3KD · 클릭해서 월별 추이 보기 →</div></td>
           <td class="r" style="font-size:14px;">$4,257</td>
           <td class="r" style="font-size:14px; font-weight:800;">184</td>
           <td class="r">$23.14</td>
@@ -363,10 +363,10 @@ body {
               <span style="font-size:10px; color:var(--muted); white-space:nowrap;">26.9%</span>
             </div>
           </td>
-          <td><span class="pill pill-g">2ì</span></td>
+          <td><span class="pill pill-g">2위</span></td>
         </tr>
         <tr class="clickable" onclick="openProdModal('B0FX1SC6S9')">
-          <td><div class="pname">ì ¤ë¦¬ í¸ë© í¬ì´ í´ë ì  50ml</div><div class="pasin">B0FX1SC6S9 Â· í´ë¦­í´ì ìë³ ì¶ì´ ë³´ê¸° â</div></td>
+          <td><div class="pname">젤리 푸딩 포어 클렌저 50ml</div><div class="pasin">B0FX1SC6S9 · 클릭해서 월별 추이 보기 →</div></td>
           <td class="r">$1,486</td>
           <td class="r" style="font-size:14px; font-weight:800;">166</td>
           <td class="r">$8.95</td>
@@ -378,10 +378,10 @@ body {
               <span style="font-size:10px; color:var(--muted); white-space:nowrap;">24.3%</span>
             </div>
           </td>
-          <td><span class="pill pill-y">3ì</span></td>
+          <td><span class="pill pill-y">3위</span></td>
         </tr>
         <tr class="clickable" onclick="openProdModal('B0F8SWGCBN')">
-          <td><div class="pname">ì¹´ë° ì¸ë¼ 30ml</div><div class="pasin">B0F8SWGCBN Â· í´ë¦­í´ì ìë³ ì¶ì´ ë³´ê¸° â</div></td>
+          <td><div class="pname">카밍 세럼 30ml</div><div class="pasin">B0F8SWGCBN · 클릭해서 월별 추이 보기 →</div></td>
           <td class="r">$313</td>
           <td class="r" style="font-size:14px; font-weight:800;">28</td>
           <td class="r">$11.19</td>
@@ -393,10 +393,10 @@ body {
               <span style="font-size:10px; color:var(--muted); white-space:nowrap;">4.1%</span>
             </div>
           </td>
-          <td><span class="pill pill-y">4ì</span></td>
+          <td><span class="pill pill-y">4위</span></td>
         </tr>
         <tr class="clickable" onclick="openProdModal('B0F8SBMDZ3')">
-          <td><div class="pname">ë¼ì´ì¤ ë°í¬ í ë 150ml</div><div class="pasin">B0F8SBMDZ3 Â· í´ë¦­í´ì ìë³ ì¶ì´ ë³´ê¸° â</div></td>
+          <td><div class="pname">라이스 밀크 토너 150ml</div><div class="pasin">B0F8SBMDZ3 · 클릭해서 월별 추이 보기 →</div></td>
           <td class="r">$358</td>
           <td class="r" style="font-size:14px; font-weight:800;">25</td>
           <td class="r">$14.31</td>
@@ -408,10 +408,10 @@ body {
               <span style="font-size:10px; color:var(--muted); white-space:nowrap;">3.7%</span>
             </div>
           </td>
-          <td><span class="pill pill-y">5ì</span></td>
+          <td><span class="pill pill-y">5위</span></td>
         </tr>
         <tr class="clickable" onclick="openProdModal('B0G6CLRJYK')">
-          <td><div class="pname">ì¿¨ ì¹´ë° í ë í¨ë 60ë§¤</div><div class="pasin">B0G6CLRJYK Â· í´ë¦­í´ì ìë³ ì¶ì´ ë³´ê¸° â</div></td>
+          <td><div class="pname">쿨 카밍 토너 패드 60매</div><div class="pasin">B0G6CLRJYK · 클릭해서 월별 추이 보기 →</div></td>
           <td class="r">$309</td>
           <td class="r" style="font-size:14px; font-weight:800;">15</td>
           <td class="r">$20.59</td>
@@ -423,51 +423,51 @@ body {
               <span style="font-size:10px; color:var(--muted); white-space:nowrap;">2.2%</span>
             </div>
           </td>
-          <td><span class="pill pill-y">6ì</span></td>
+          <td><span class="pill pill-y">6위</span></td>
         </tr>
       </tbody>
     </table>
   </div>
 
-  <!-- ì¬ê³  íí© -->
-  <div class="sec-label">ð¦ FBA ì¬ê³  íí© (2026.06.22 ê¸°ì¤ Â· Seller Central)</div>
+  <!-- 재고 현황 -->
+  <div class="sec-label">📦 FBA 재고 현황 (2026.06.22 기준 · Seller Central)</div>
   <div class="card">
-    <div class="card-t">ì íë³ ì¬ê³  ìë Â· ìì ìì§ì¼</div>
-    <div class="card-s">ìì ìì§ì¼ = íì¬ ì¬ê³  Ã· ì¼ íê·  íë§¤ìë(ì§ë 30ì¼ ê¸°ì¤) Â· ð´ 30ì¼ ë¯¸ë§ Â· ð¡ 30~90ì¼ Â· ð¢ 90ì¼ ì´ì</div>
+    <div class="card-t">제품별 재고 수량 · 예상 소진일</div>
+    <div class="card-s">예상 소진일 = 현재 재고 ÷ 일 평균 판매속도(지난 30일 기준) · 🔴 30일 미만 · 🟡 30~90일 · 🟢 90일 이상</div>
     <table class="tbl" id="invTable">
       <thead>
         <tr>
-          <th>ìí</th>
-          <th class="r">FBA ê°ì©ì¬ê³ </th>
-          <th class="r">ìê³ ì¤</th>
-          <th class="r">30ì¼ íë§¤</th>
-          <th class="r">ì¼ íë§¤ìë</th>
-          <th class="r">ìì ìì§ì¼</th>
-          <th>ìí</th>
-          <th style="min-width:160px;">ì¬ê³  ì¬ì </th>
+          <th>상품</th>
+          <th class="r">FBA 가용재고</th>
+          <th class="r">입고중</th>
+          <th class="r">30일 판매</th>
+          <th class="r">일 판매속도</th>
+          <th class="r">예상 소진일</th>
+          <th>상태</th>
+          <th style="min-width:160px;">재고 여유</th>
         </tr>
       </thead>
       <tbody id="invTbody"></tbody>
     </table>
   </div>
 
-  <!-- ì¸ì¬ì´í¸ -->
-  <div class="sec-label">ð¡ ì£¼ì ì¸ì¬ì´í¸</div>
+  <!-- 인사이트 -->
+  <div class="sec-label">💡 주요 인사이트</div>
   <div class="ins-row">
     <div class="ins">
-      <div class="ins-icon">ð</div>
-      <div class="ins-t">CVR 11ë°° ì±ì¥ Â· í¸ëí½ ì§ ê°ì </div>
-      <div class="ins-b">ë°ì¹­ ì²« ë¬ 0.97~5.34%ìì 3ì 11.5%, 5ì 8.76%ë¡ ì ì§. ì¸ìì´ ì¤ì´ë ë§¤ì¶ êµ¬ì¡°ë ê±´ê°í´ì§ë ì¤.</div>
+      <div class="ins-icon">📈</div>
+      <div class="ins-t">CVR 11배 성장 · 트래픽 질 개선</div>
+      <div class="ins-b">런칭 첫 달 0.97~5.34%에서 3월 11.5%, 5월 8.76%로 유지. 세션이 줄어도 매출 구조는 건강해지는 중.</div>
     </div>
     <div class="ins">
-      <div class="ins-icon">ð</div>
-      <div class="ins-t">5ì ë§¤ì¶ 1ìë íì´ëë¡ ë°°ë¦¬ì´ í¬ë¦¼</div>
-      <div class="ins-b">5ì í¬ë¦¼ $4,257 vs í´ë ì  100ml $3,778. ë¨ê°($23.14)ê° ëì ìë(184ê°)ì´ ì ì´ë ë§¤ì¶ 1ì. í´ë ì ë íê·  $14.26ì íë§¤ ì¤ì¼ë¡ ì¿ í° ìµì í íì.</div>
+      <div class="ins-icon">🏆</div>
+      <div class="ins-t">5월 매출 1위는 하이드로 배리어 크림</div>
+      <div class="ins-b">5월 크림 $4,257 vs 클렌저 100ml $3,778. 단가($23.14)가 높아 수량(184개)이 적어도 매출 1위. 클렌저는 평균 $14.26에 판매 중으로 쿠폰 최적화 필요.</div>
     </div>
     <div class="ins">
-      <div class="ins-icon">â¡</div>
-      <div class="ins-t">10~11ì ë ì´ë²¤í¸ Â· ì í í¨ì¨ ë®ìì</div>
-      <div class="ins-b">10ì 41KÂ·11ì 64K ì¸ì ì ì â CVR 1.80%Â·0.97%. ëê·ëª¨ í ì¸ í¸ëí½ì´ìì¼ë ì¤ì  êµ¬ë§¤ ì íì ì ì¡°. 12ì ì´í CVR íë³µ.</div>
+      <div class="ins-icon">⚡</div>
+      <div class="ins-t">10~11월 딜 이벤트 · 전환 효율 낮았음</div>
+      <div class="ins-b">10월 41K·11월 64K 세션 유입 → CVR 1.80%·0.97%. 대규모 할인 트래픽이었으나 실제 구매 전환은 저조. 12월 이후 CVR 회복.</div>
     </div>
   </div>
 
@@ -476,46 +476,46 @@ body {
 <!-- Product Modal -->
 <div class="modal-overlay" id="prodModal">
   <div class="modal-box">
-    <button class="modal-close" onclick="closeProdModal()">Ã</button>
+    <button class="modal-close" onclick="closeProdModal()">×</button>
     <div class="modal-name" id="mName"></div>
     <div class="modal-asin" id="mAsin"></div>
     <div class="modal-stats" style="grid-template-columns:repeat(6,1fr);">
-      <div class="mstat"><div class="mstat-l">5ì ë§¤ì¶</div><div class="mstat-v" id="mRev" style="color:var(--orange);"></div></div>
-      <div class="mstat"><div class="mstat-l">5ì íë§¤ë</div><div class="mstat-v" id="mUnits"></div></div>
-      <div class="mstat"><div class="mstat-l">5ì íê· ë¨ê°</div><div class="mstat-v" id="mAsp"></div></div>
-      <div class="mstat"><div class="mstat-l">5ì ì¸ì</div><div class="mstat-v" id="mSessions" style="color:var(--blue);"></div></div>
-      <div class="mstat"><div class="mstat-l">5ì CVR</div><div class="mstat-v" id="mCvr" style="color:var(--green);"></div></div>
-      <div class="mstat"><div class="mstat-l">íì¬ FBA ì¬ê³ </div><div class="mstat-v" id="mStock"></div></div>
+      <div class="mstat"><div class="mstat-l">5월 매출</div><div class="mstat-v" id="mRev" style="color:var(--orange);"></div></div>
+      <div class="mstat"><div class="mstat-l">5월 판매량</div><div class="mstat-v" id="mUnits"></div></div>
+      <div class="mstat"><div class="mstat-l">5월 평균단가</div><div class="mstat-v" id="mAsp"></div></div>
+      <div class="mstat"><div class="mstat-l">5월 세션</div><div class="mstat-v" id="mSessions" style="color:var(--blue);"></div></div>
+      <div class="mstat"><div class="mstat-l">5월 CVR</div><div class="mstat-v" id="mCvr" style="color:var(--green);"></div></div>
+      <div class="mstat"><div class="mstat-l">현재 FBA 재고</div><div class="mstat-v" id="mStock"></div></div>
     </div>
     <div class="modal-charts" style="grid-template-columns:1fr 1fr 1fr;">
       <div>
-        <div style="font-size:12px; font-weight:700; margin-bottom:8px; color:var(--text);">ìë³ ë§¤ì¶ Â· Ordered Product Sales</div>
+        <div style="font-size:12px; font-weight:700; margin-bottom:8px; color:var(--text);">월별 매출 · Ordered Product Sales</div>
         <div class="modal-ch"><canvas id="mRevChart"></canvas></div>
       </div>
       <div>
-        <div style="font-size:12px; font-weight:700; margin-bottom:8px; color:var(--text);">ìë³ íë§¤ë Â· Units Ordered</div>
+        <div style="font-size:12px; font-weight:700; margin-bottom:8px; color:var(--text);">월별 판매량 · Units Ordered</div>
         <div class="modal-ch"><canvas id="mUnitsChart"></canvas></div>
       </div>
       <div>
-        <div style="font-size:12px; font-weight:700; margin-bottom:8px; color:var(--text);">ìë³ íê· ë¨ê° Â· Avg Selling Price</div>
+        <div style="font-size:12px; font-weight:700; margin-bottom:8px; color:var(--text);">월별 평균단가 · Avg Selling Price</div>
         <div class="modal-ch"><canvas id="mAspChart"></canvas></div>
       </div>
     </div>
     <div class="modal-charts" style="grid-template-columns:1fr 1fr; margin-top:14px;">
       <div>
-        <div style="font-size:12px; font-weight:700; margin-bottom:4px; color:var(--text);">ìë³ ì¸ì Â· Sessions <span style="font-size:10px; color:var(--muted); font-weight:400;">(ì ì²´ ë¸ëë)</span></div>
+        <div style="font-size:12px; font-weight:700; margin-bottom:4px; color:var(--text);">월별 세션 · Sessions <span style="font-size:10px; color:var(--muted); font-weight:400;">(전체 브랜드)</span></div>
         <div class="modal-ch"><canvas id="mSessionsChart"></canvas></div>
       </div>
       <div>
-        <div style="font-size:12px; font-weight:700; margin-bottom:4px; color:var(--text);">ìë³ ì íì¨ Â· CVR <span style="font-size:10px; color:var(--muted); font-weight:400;">(ì ì²´ ë¸ëë)</span></div>
+        <div style="font-size:12px; font-weight:700; margin-bottom:4px; color:var(--text);">월별 전환율 · CVR <span style="font-size:10px; color:var(--muted); font-weight:400;">(전체 브랜드)</span></div>
         <div class="modal-ch"><canvas id="mCvrChart"></canvas></div>
       </div>
     </div>
-    <div class="modal-note" id="mNote">â 2026ë 5ì ë°ì´í° íì¸ ìë£ &nbsp;Â·&nbsp; ì´ì  ì ë°ì´í°: Seller Central ì¬ìì§ ìì </div>
+    <div class="modal-note" id="mNote">● 2026년 5월 데이터 확인 완료 &nbsp;·&nbsp; 이전 월 데이터: Seller Central 재수집 예정</div>
   </div>
 </div>
 
-<div class="footer">Soonding Amazon US ëìë³´ë Â· Amazon Seller Central Business Reports ê¸°ì¤ Â· 2026.06.19</div>
+<div class="footer">Soonding Amazon US 대시보드 · Amazon Seller Central Business Reports 기준 · 2026.06.19</div>
 
 <script>
 const months = ['25.06','25.07','25.08','25.09','25.10','25.11','25.12','26.01','26.02','26.03','26.04','26.05','26.06*'];
@@ -525,7 +525,7 @@ const sessions = [2680, 12869, 10241, 14363, 41703, 63994, 13671, 14975, 10258, 
 const cvr      = [5.34, 4.25, 3.54, 3.17, 1.80, 0.97, 5.03, 3.91, 7.59, 11.50, 9.97, 8.76, 6.45];
 const asp      = [21.58, 18.36, 20.17, 20.17, 18.95, 11.58, 18.50, 18.22, 18.38, 14.81, 14.48, 15.38, 13.57];
 
-// FBA Inventory data (2026.06.22 ê¸°ì¤ Â· Seller Central)
+// FBA Inventory data (2026.06.22 기준 · Seller Central)
 const inventory = {
   'B0F8STGMNS': { available:969, inbound:300, units30d:204 },
   'B0F8SHC3KD': { available:691, inbound:0,   units30d:39  },
@@ -539,12 +539,12 @@ const inventory = {
 (function(){
   const asins = ['B0F8STGMNS','B0F8SHC3KD','B0FX1SC6S9','B0F8SWGCBN','B0F8SBMDZ3','B0G6CLRJYK'];
   const names = {
-    'B0F8STGMNS':'ì ¤ë¦¬ í¸ë© í¬ì´ í´ë ì  100ml',
-    'B0F8SHC3KD':'íì´ëë¡ ë°°ë¦¬ì´ í¬ë¦¼ 80ml',
-    'B0FX1SC6S9':'ì ¤ë¦¬ í¸ë© í¬ì´ í´ë ì  50ml',
-    'B0F8SWGCBN':'ì¹´ë° ì¸ë¼ 30ml',
-    'B0F8SBMDZ3':'ë¼ì´ì¤ ë°í¬ í ë 150ml',
-    'B0G6CLRJYK':'ì¿¨ ì¹´ë° í ë í¨ë 60ë§¤',
+    'B0F8STGMNS':'젤리 푸딩 포어 클렌저 100ml',
+    'B0F8SHC3KD':'하이드로 배리어 크림 80ml',
+    'B0FX1SC6S9':'젤리 푸딩 포어 클렌저 50ml',
+    'B0F8SWGCBN':'카밍 세럼 30ml',
+    'B0F8SBMDZ3':'라이스 밀크 토너 150ml',
+    'B0G6CLRJYK':'쿨 카밍 토너 패드 60매',
   };
   const tbody = document.getElementById('invTbody');
   if (!tbody) return;
@@ -556,18 +556,18 @@ const inventory = {
     const days = Math.min(rawDays, 999);
     const pct = Math.min(days / 180 * 100, 100);
     const status = days < 30
-      ? '<span class="pill pill-r">ð´ ê¸´ê¸</span>'
+      ? '<span class="pill pill-r">🔴 긴급</span>'
       : days < 90
-        ? '<span class="pill pill-y">ð¡ ì£¼ì</span>'
-        : '<span class="pill pill-g">ð¢ ìí¸</span>';
+        ? '<span class="pill pill-y">🟡 주의</span>'
+        : '<span class="pill pill-g">🟢 양호</span>';
     const barColor = days < 30 ? '#ef4444' : days < 90 ? '#f59e0b' : '#10b981';
-    const daysDisplay = days >= 999 ? '999ì¼+' : days + 'ì¼';
+    const daysDisplay = days >= 999 ? '999일+' : days + '일';
     html += `<tr>
       <td><div class="pname">${names[asin]}</div><div class="pasin">${asin}</div></td>
       <td class="r" style="font-size:14px; font-weight:800;">${inv.available.toLocaleString()}</td>
       <td class="r" style="color:var(--blue);">${inv.inbound > 0 ? '+' + inv.inbound : '-'}</td>
       <td class="r">${inv.units30d}</td>
-      <td class="r">${dailyRate}/ì¼</td>
+      <td class="r">${dailyRate}/일</td>
       <td class="r" style="font-weight:700;">${daysDisplay}</td>
       <td>${status}</td>
       <td><div class="bar-wrap"><div class="bar-bg"><div class="bar-fill" style="width:${pct.toFixed(0)}%; background:${barColor};"></div></div><span style="font-size:10px; color:var(--muted);">${daysDisplay}</span></div></td>
@@ -576,8 +576,8 @@ const inventory = {
   tbody.innerHTML = html;
 })();
 
-// Ad spend data (SP Â· Amazon Campaign Manager Â· 2026.04~)
-// 2026.03.29 ì´ì ì ë ì§ í¼ì»¤ 85ì¼ ì íì¼ë¡ ìì§ ë¶ê°
+// Ad spend data (SP · Amazon Campaign Manager · 2026.04~)
+// 2026.03.29 이전은 날짜 피커 85일 제한으로 수집 불가
 const adSpend = [null, null, null, null, null, null, null, null, null, null, 2624, 2194, 1442];
 
 const isPartial = months.map(m => m.includes('*'));
@@ -588,13 +588,13 @@ Chart.defaults.font.size = 10;
 const gridColor = 'rgba(0,0,0,0.04)';
 const tooltipBg = 'rgba(35,47,62,0.95)';
 
-// ââ Revenue Chart ââ
+// ── Revenue Chart ──
 new Chart(document.getElementById('revenueChart'), {
   type: 'bar',
   data: {
     labels: months,
     datasets: [{
-      label: 'ë§¤ì¶ ($)',
+      label: '매출 ($)',
       data: revenue,
       backgroundColor: revenue.map((v, i) => {
         if (i === 9) return '#FF9900';
@@ -612,7 +612,7 @@ new Chart(document.getElementById('revenueChart'), {
       tooltip: {
         backgroundColor: tooltipBg,
         callbacks: {
-          label: ctx => ` $${ctx.parsed.y.toLocaleString('en', {minimumFractionDigits: 0})}${isPartial[ctx.dataIndex] ? ' (ì§íì¤)' : ''}`
+          label: ctx => ` $${ctx.parsed.y.toLocaleString('en', {minimumFractionDigits: 0})}${isPartial[ctx.dataIndex] ? ' (진행중)' : ''}`
         }
       }
     },
@@ -623,7 +623,7 @@ new Chart(document.getElementById('revenueChart'), {
   }
 });
 
-// ââ Units Chart ââ
+// ── Units Chart ──
 new Chart(document.getElementById('unitsChart'), {
   type: 'bar',
   data: {
@@ -646,7 +646,7 @@ new Chart(document.getElementById('unitsChart'), {
       legend: { display: false },
       tooltip: {
         backgroundColor: tooltipBg,
-        callbacks: { label: ctx => ` ${ctx.parsed.y.toLocaleString()}ê°${isPartial[ctx.dataIndex] ? ' (ì§íì¤)' : ''}` }
+        callbacks: { label: ctx => ` ${ctx.parsed.y.toLocaleString()}개${isPartial[ctx.dataIndex] ? ' (진행중)' : ''}` }
       }
     },
     scales: {
@@ -656,13 +656,13 @@ new Chart(document.getElementById('unitsChart'), {
   }
 });
 
-// ââ Session Chart ââ
+// ── Session Chart ──
 new Chart(document.getElementById('sessionChart'), {
   type: 'bar',
   data: {
     labels: months,
     datasets: [{
-      label: 'ì¸ì',
+      label: '세션',
       data: sessions,
       backgroundColor: sessions.map((v, i) => {
         if (v > 20000) return 'rgba(139,92,246,0.75)'; // deal event months
@@ -679,7 +679,7 @@ new Chart(document.getElementById('sessionChart'), {
       legend: { display: false },
       tooltip: {
         backgroundColor: tooltipBg,
-        callbacks: { label: ctx => ` ${ctx.parsed.y.toLocaleString()}ì¸ì` }
+        callbacks: { label: ctx => ` ${ctx.parsed.y.toLocaleString()}세션` }
       }
     },
     scales: {
@@ -689,7 +689,7 @@ new Chart(document.getElementById('sessionChart'), {
   }
 });
 
-// ââ CVR Chart ââ
+// ── CVR Chart ──
 new Chart(document.getElementById('cvrChart'), {
   type: 'line',
   data: {
@@ -724,43 +724,43 @@ new Chart(document.getElementById('cvrChart'), {
   }
 });
 
-// ââ Product Revenue Chart ââ
-// Sorted by units (íë§¤ë ê¸°ì¤)
-const prodLabels = ['í´ë ì  100ml', 'íì´ëë¡ í¬ë¦¼', 'í´ë ì  50ml', 'ì¹´ë° ì¸ë¼', 'ë¼ì´ì¤ë°í¬ í ë', 'ì¿¨ì¹´ë° í¨ë'];
+// ── Product Revenue Chart ──
+// Sorted by units (판매량 기준)
+const prodLabels = ['클렌저 100ml', '하이드로 크림', '클렌저 50ml', '카밍 세럼', '라이스밀크 토너', '쿨카밍 패드'];
 const prodRev    = [3778.17, 4257.00, 1486.44, 313.25, 357.81, 308.79];
 const prodUnits  = [265, 184, 166, 28, 25, 15];
 const prodColors = ['#FF9900','rgba(255,153,0,0.75)','rgba(255,153,0,0.55)','rgba(59,130,246,0.7)','rgba(59,130,246,0.55)','rgba(59,130,246,0.4)'];
 
-// Per-product monthly data (ì¸ë±ì¤: 25.06=0 ~ 26.06*=12)
+// Per-product monthly data (인덱스: 25.06=0 ~ 26.06*=12)
 // Jun25=0, Jul25=1, Aug25=2, Sep25=3, Oct25=4, Nov25=5, Dec25=6, Jan26=7, Feb26=8, Mar26=9, Apr26=10, May26=11, Jun26*=12
 const N = null;
 const prodMonthly = {
-  'B0F8STGMNS': { name:'ì ¤ë¦¬ í¸ë© í¬ì´ í´ë ì  100ml',
+  'B0F8STGMNS': { name:'젤리 푸딩 포어 클렌저 100ml',
     rev:        [899.10,  8329.88, 6673.32, 8471.52, 12936.16, 4434.99, 6252.17, 5188.14, 2342.04, 11900.96, 9020.38, 3778.17, 1770.87],
     units:      [45,      447,     334,     424,     687,      380,     321,     263,     123,     771,      697,     265,     112],
     sessionsArr:[1253,    6876,    6263,    12727,   39776,    61546,   11271,   11531,   4726,    4359,     6572,    3234,    2052],
     asp:14.26 },
-  'B0F8SHC3KD': { name:'íì´ëë¡ ë°°ë¦¬ì´ í¬ë¦¼ 80ml',
+  'B0F8SHC3KD': { name:'하이드로 배리어 크림 80ml',
     rev:        [792.54,  391.62,  279.72,  536.13,  400.96,   1649.66, 5669.85, 4001.55, 5361.50, 6207.88,  5549.08, 4257.00, 439.34],
     units:      [34,      22,      12,      23,      19,       116,     247,     173,     234,     315,      240,     184,     21],
     sessionsArr:[749,     722,     342,     337,     294,      413,     669,     750,     1302,    3571,     1767,    1045,    589],
     asp:23.14 },
-  'B0FX1SC6S9': { name:'ì ¤ë¦¬ í¸ë© í¬ì´ í´ë ì  50ml',
+  'B0FX1SC6S9': { name:'젤리 푸딩 포어 클렌저 50ml',
     rev:        [N,       N,       N,       N,       N,        695.46,  631.16,  844.38,  1157.75, 2218.11,  1747.52, 1486.44, 880.14],
     units:      [N,       N,       N,       N,       N,        99,      105,     106,     146,     281,      195,     166,     99],
     sessionsArr:[N,       N,       N,       N,       95,       805,     736,     952,     1070,    1376,     1138,    1249,    724],
     asp:8.95 },
-  'B0F8SWGCBN': { name:'ì¹´ë° ì¸ë¼ 30ml',
+  'B0F8SWGCBN': { name:'카밍 세럼 30ml',
     rev:        [708.66,  580.17,  137.16,  45.72,   777.19,   228.58,  266.57,  395.84,  4672.58, 996.13,   288.52,  313.25,  109.38],
     units:      [31,      30,      6,       2,       36,       17,      19,      30,      237,     76,       25,      28,      10],
     sessionsArr:[306,     672,     354,     186,     369,      210,     269,     579,     1999,    1576,     490,     680,     277],
     asp:11.19 },
-  'B0F8SBMDZ3': { name:'ë¼ì´ì¤ ë°í¬ í ë 150ml',
+  'B0F8SBMDZ3': { name:'라이스 밀크 토너 150ml',
     rev:        [686.07,  907.44,  291.06,  166.32,  416.75,   368.95,  225.90,  298.26,  258.32,  620.21,   415.04,  357.81,  193.86],
     units:      [33,      57,      14,      8,       25,       25,      13,      17,      15,      41,       27,      25,      13],
     sessionsArr:[372,     4599,    3282,    1082,    870,      485,     431,     602,     437,     734,      648,     720,     404],
     asp:14.31 },
-  'B0G6CLRJYK': { name:'ì¿¨ ì¹´ë° í ë í¨ë 60ë§¤',
+  'B0G6CLRJYK': { name:'쿨 카밍 토너 패드 60매',
     rev:        [N,       N,       N,       N,       N,        N,       N,       20.79,   686.07,  206.04,   408.29,  308.79,  62.37],
     units:      [N,       N,       N,       N,       N,        N,       N,       1,       33,      12,       20,      15,      3],
     sessionsArr:[N,       N,       N,       N,       N,        N,       25,      46,      153,     260,      356,     443,     609],
@@ -771,7 +771,7 @@ new Chart(document.getElementById('productRevChart'), {
   type: 'bar',
   data: {
     labels: prodLabels,
-    datasets: [{ label: 'ë§¤ì¶ ($)', data: prodRev, backgroundColor: prodColors, borderRadius: 5, borderSkipped: false }]
+    datasets: [{ label: '매출 ($)', data: prodRev, backgroundColor: prodColors, borderRadius: 5, borderSkipped: false }]
   },
   options: {
     indexAxis: 'y',
@@ -791,14 +791,14 @@ new Chart(document.getElementById('productUnitsChart'), {
   type: 'bar',
   data: {
     labels: prodLabels,
-    datasets: [{ label: 'íë§¤ë', data: prodUnits, backgroundColor: prodColors, borderRadius: 5, borderSkipped: false }]
+    datasets: [{ label: '판매량', data: prodUnits, backgroundColor: prodColors, borderRadius: 5, borderSkipped: false }]
   },
   options: {
     indexAxis: 'y',
     responsive: true, maintainAspectRatio: false,
     plugins: {
       legend: { display: false },
-      tooltip: { backgroundColor: tooltipBg, callbacks: { label: ctx => ` ${ctx.parsed.x}ê°` } }
+      tooltip: { backgroundColor: tooltipBg, callbacks: { label: ctx => ` ${ctx.parsed.x}개` } }
     },
     scales: {
       x: { grid: { color: gridColor }, ticks: { stepSize: 50 } },
@@ -807,13 +807,13 @@ new Chart(document.getElementById('productUnitsChart'), {
   }
 });
 
-// ââ ASP Chart ââ
+// ── ASP Chart ──
 new Chart(document.getElementById('aspChart'), {
   type: 'line',
   data: {
     labels: months,
     datasets: [{
-      label: 'íê·  ë¨ê° ($)',
+      label: '평균 단가 ($)',
       data: asp,
       borderColor: '#f59e0b',
       backgroundColor: 'rgba(245,158,11,0.08)',
@@ -842,7 +842,7 @@ new Chart(document.getElementById('aspChart'), {
   }
 });
 
-// ââ Ad Spend vs Revenue Chart ââ
+// ── Ad Spend vs Revenue Chart ──
 const adMonths = months.filter((_, i) => adSpend[i] !== null);
 const adRevData = revenue.filter((_, i) => adSpend[i] !== null);
 const adSpendData = adSpend.filter(v => v !== null);
@@ -854,7 +854,7 @@ new Chart(document.getElementById('adSpendChart'), {
     labels: adMonths,
     datasets: [
       {
-        label: 'ë§¤ì¶ ($)',
+        label: '매출 ($)',
         data: adRevData,
         backgroundColor: 'rgba(255,153,0,0.65)',
         borderRadius: 5,
@@ -863,7 +863,7 @@ new Chart(document.getElementById('adSpendChart'), {
         order: 2,
       },
       {
-        label: 'SP ê´ê³ ë¹ ($)',
+        label: 'SP 광고비 ($)',
         data: adSpendData,
         backgroundColor: 'rgba(59,130,246,0.75)',
         borderRadius: 5,
@@ -889,7 +889,7 @@ new Chart(document.getElementById('adSpendChart'), {
   }
 });
 
-// ââ ACOS Chart ââ
+// ── ACOS Chart ──
 new Chart(document.getElementById('acosChart'), {
   type: 'bar',
   data: {
@@ -909,10 +909,10 @@ new Chart(document.getElementById('acosChart'), {
       tooltip: {
         backgroundColor: tooltipBg,
         callbacks: {
-          label: ctx => ` ACOS: ${ctx.parsed.y.toFixed(1)}%${ctx.dataIndex === acosData.length-1 ? ' (ì ë¯¸ìì±)' : ''}`,
+          label: ctx => ` ACOS: ${ctx.parsed.y.toFixed(1)}%${ctx.dataIndex === acosData.length-1 ? ' (월 미완성)' : ''}`,
           afterLabel: ctx => {
             const i = ctx.dataIndex;
-            return [` ê´ê³ ë¹: $${adSpendData[i].toLocaleString('en')}`, ` ë§¤ì¶: $${adRevData[i].toLocaleString('en')}`];
+            return [` 광고비: $${adSpendData[i].toLocaleString('en')}`, ` 매출: $${adRevData[i].toLocaleString('en')}`];
           }
         }
       }
@@ -928,7 +928,7 @@ new Chart(document.getElementById('acosChart'), {
   }
 });
 
-// ââ Product Modal ââ
+// ── Product Modal ──
 let mRevChartInst = null, mUnitsChartInst = null, mAspChartInst = null, mSessionsChartInst = null, mCvrChartInst = null;
 
 function openProdModal(asin) {
@@ -938,7 +938,7 @@ function openProdModal(asin) {
   document.getElementById('mName').textContent = d.name;
   document.getElementById('mAsin').textContent = asin;
   document.getElementById('mRev').textContent   = '$' + d.rev[11].toLocaleString('en', {minimumFractionDigits:2});
-  document.getElementById('mUnits').textContent = d.units[11] + 'ê°';
+  document.getElementById('mUnits').textContent = d.units[11] + '개';
   document.getElementById('mAsp').textContent      = '$' + d.asp.toFixed(2);
   const maySess = d.sessionsArr ? d.sessionsArr[11] : null;
   const mayUnits = d.units[11];
@@ -946,7 +946,7 @@ function openProdModal(asin) {
   document.getElementById('mSessions').textContent = maySess ? maySess.toLocaleString() : '-';
   document.getElementById('mCvr').textContent      = mayCvr;
   const inv = inventory[asin];
-  document.getElementById('mStock').textContent = inv ? inv.available.toLocaleString() + 'ê°' : '-';
+  document.getElementById('mStock').textContent = inv ? inv.available.toLocaleString() + '개' : '-';
 
   // Destroy old charts
   if (mRevChartInst)   { mRevChartInst.destroy();   mRevChartInst = null; }
@@ -966,7 +966,7 @@ function openProdModal(asin) {
     data: {
       labels: months,
       datasets: [{
-        label: 'ë§¤ì¶ ($)',
+        label: '매출 ($)',
         data: d.rev,
         backgroundColor: barColors,
         borderRadius: 4, borderSkipped: false,
@@ -978,7 +978,7 @@ function openProdModal(asin) {
         legend: { display: false },
         tooltip: {
           backgroundColor: tooltipBg,
-          callbacks: { label: ctx => ctx.parsed.y != null ? ` $${ctx.parsed.y.toLocaleString('en', {minimumFractionDigits:0})}` : ' ë°ì´í° ìì§ ìì ' }
+          callbacks: { label: ctx => ctx.parsed.y != null ? ` $${ctx.parsed.y.toLocaleString('en', {minimumFractionDigits:0})}` : ' 데이터 수집 예정' }
         }
       },
       scales: {
@@ -993,7 +993,7 @@ function openProdModal(asin) {
     data: {
       labels: months,
       datasets: [{
-        label: 'íë§¤ë',
+        label: '판매량',
         data: d.units,
         backgroundColor: barColors,
         borderRadius: 4, borderSkipped: false,
@@ -1005,7 +1005,7 @@ function openProdModal(asin) {
         legend: { display: false },
         tooltip: {
           backgroundColor: tooltipBg,
-         callbacks: { label: ctx => ctx.parsed.y != null ? ` ${ctx.parsed.y}ê°` : ' ë°ì´í° ìì§ ìì ' }
+          callbacks: { label: ctx => ctx.parsed.y != null ? ` ${ctx.parsed.y}개` : ' 데이터 수집 예정' }
         }
       },
       scales: {
@@ -1022,7 +1022,7 @@ function openProdModal(asin) {
     data: {
       labels: months,
       datasets: [{
-        label: 'ì¸ì',
+        label: '세션',
         data: prodSessData,
         backgroundColor: months.map((m,i) => i===11 ? 'rgba(59,130,246,0.75)' : isPartial[i] ? 'rgba(59,130,246,0.25)' : 'rgba(59,130,246,0.4)'),
         borderRadius: 4, borderSkipped: false,
@@ -1032,7 +1032,7 @@ function openProdModal(asin) {
       responsive: true, maintainAspectRatio: false,
       plugins: {
         legend: { display: false },
-        tooltip: { backgroundColor: tooltipBg, callbacks: { label: ctx => ctx.parsed.y != null ? ` ${ctx.parsed.y.toLocaleString()}` : ' ë°ì´í° ìì' } }
+        tooltip: { backgroundColor: tooltipBg, callbacks: { label: ctx => ctx.parsed.y != null ? ` ${ctx.parsed.y.toLocaleString()}` : ' 데이터 없음' } }
       },
       scales: {
         y: { grid: { color: gridColor }, ticks: { callback: v => v >= 1000 ? (v/1000).toFixed(0)+'K' : v } },
@@ -1070,7 +1070,7 @@ function openProdModal(asin) {
       responsive: true, maintainAspectRatio: false,
       plugins: {
         legend: { display: false },
-        tooltip: { backgroundColor: tooltipBg, callbacks: { label: ctx => ctx.parsed.y != null ? ` ${ctx.parsed.y.toFixed(2)}%` : ' ë°ì´í° ìì' } }
+        tooltip: { backgroundColor: tooltipBg, callbacks: { label: ctx => ctx.parsed.y != null ? ` ${ctx.parsed.y.toFixed(2)}%` : ' 데이터 없음' } }
       },
       scales: {
         y: { grid: { color: gridColor }, ticks: { callback: v => v + '%' } },
@@ -1089,7 +1089,7 @@ function openProdModal(asin) {
     data: {
       labels: months,
       datasets: [{
-        label: 'íê· ë¨ê° ($)',
+        label: '평균단가 ($)',
         data: aspData,
         borderColor: '#f59e0b',
         backgroundColor: 'rgba(245,158,11,0.08)',
@@ -1109,7 +1109,7 @@ function openProdModal(asin) {
         legend: { display: false },
         tooltip: {
           backgroundColor: tooltipBg,
-          callbacks: { label: ctx => ctx.parsed.y != null ? ` $${ctx.parsed.y.toFixed(2)}` : ' ë°ì´í° ìì' }
+          callbacks: { label: ctx => ctx.parsed.y != null ? ` $${ctx.parsed.y.toFixed(2)}` : ' 데이터 없음' }
         }
       },
       scales: {
